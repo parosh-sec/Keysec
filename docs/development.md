@@ -16,7 +16,7 @@
 ### 1.2 Setup Commands
 ```bash
 # Clone the repository
-git clone https://github.com/cypher-21/keysec.git
+git clone https://github.com/parosh-sec/keysec.git
 cd keysec
 
 # Install dependencies

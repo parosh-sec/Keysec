@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://keysec.in"><strong>Live site</strong></a> ·
-  <a href="https://github.com/cypher-21/Keysec">GitHub</a> ·
+  <a href="https://github.com/parosh-sec/Keysec">GitHub</a> ·
   <a href="#tool-categories">Tool categories</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="docs/security.md">Security model</a> ·
@@ -152,7 +152,7 @@ New tools must be deterministic, client-side only, and follow the registry/toolk
 
 ## Contributing
 
-KeySec is **free and open source (MIT)** — contributions from everyone are welcome. If KeySec is useful to you, please ★ star the repository on [GitHub](https://github.com/cypher-21/Keysec); it helps others discover the project.
+KeySec is **free and open source (MIT)** — contributions from everyone are welcome. If KeySec is useful to you, please ★ star the repository on [GitHub](https://github.com/parosh-sec/Keysec); it helps others discover the project.
 
 1. Fork the repository and create a branch.
 2. Make your change following `AGENTS.md` conventions (client-side only, shared input coercion, semantic Tailwind tokens).
@@ -161,4 +161,4 @@ KeySec is **free and open source (MIT)** — contributions from everyone are wel
 
 ## License
 
-[MIT](LICENSE) © 2026 cypher-21.
+[MIT](LICENSE) © 2026 parosh-sec.
